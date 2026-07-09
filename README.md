@@ -32,20 +32,4 @@ Our solutions are designed to:
 
 ---
 
-## 🏗 Engineering Principles
-
-Every system we build follows these principles:
-
-- Security by Design
-- Production First
-- Enterprise Ready
-- Explainable AI
-- Governed & Auditable
-- Scalable Architecture
-- Predictable Cost
-- Client Ownership
-- Zero Vendor Lock-in
-
----
-
 # Production AI. Measured Impact.
