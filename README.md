@@ -17,38 +17,6 @@ We help organizations move beyond proof-of-concepts through outcome-driven AI en
 Enterprise AI Systems • AI Agents • RAG • Conversational AI • Document Intelligence • AI Analytics • Data Engineering • Natural Language to SQL • AWS • Azure • GCP • Kubernetes • Docker • MLOps • LLMOps
 
 ---
-## 🚀 Delivery Models
-
-### XenPods
-
-Dedicated AI engineering teams embedded into your organization to deliver production-ready AI systems through sprint-based execution.
-
-**Key Benefits**
-
-- Fixed Scope
-- Fixed Outcomes
-- Sprint-Based Delivery
-- Complete Ownership Transfer
-- No Vendor Lock-in
-- Production-First Engineering
-
----
-
-### ⚙️ XenBuilds
-
-Production-ready AI solutions designed to deploy in **days, not months**.
-
-Available solutions include:
-
-- Conversational AI
-- Document Intelligence
-- AI Data Analytics
-- Financial Intelligence
-- Enterprise Search
-- Knowledge Management Systems
-
----
-
 ## ⭐ Why Xendex AI?
 
 We don't just build AI models—we engineer **enterprise AI systems**.
